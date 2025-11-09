@@ -1,0 +1,21 @@
+{
+  "name": "queuectl",
+  "version": "1.0.0",
+  "description": "Production-style job queue CLI with retries, exponential backoff, DLQ, timeouts, priorities and scheduled jobs.",
+  "main": "bin/queuectl.js",
+  "bin": {
+    "queuectl": "./bin/queuectl.js"
+  },
+  "scripts": {
+    "start": "node ./bin/queuectl.js",
+    "test": "bash ./tests/quick_test.sh"
+  },
+  "dependencies": {
+    "better-sqlite3": "^8.2.0",
+    "commander": "^11.0.0",
+    "uuid": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
